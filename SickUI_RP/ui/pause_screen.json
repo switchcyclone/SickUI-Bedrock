@@ -1,0 +1,71 @@
+{
+  "namespace": "pause",
+
+  "dark_overlay": {
+    "type": "image",
+    "texture": "textures/ui/White",
+    "color": [0.04, 0.04, 0.08, 0.88],
+    "size": ["100%", "100%"],
+    "layer": 0
+  },
+
+  "pause_title": {
+    "type": "label",
+    "text": "§l§5⏸ §fGAME PAUSED",
+    "font_size": "extra_large",
+    "shadow": true,
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [0, 25],
+    "size": [250, 30],
+    "layer": 10
+  },
+
+  "divider": {
+    "type": "image",
+    "texture": "textures/ui/White",
+    "color": [0.5, 0.2, 0.8, 0.6],
+    "size": [180, 2],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [0, 58],
+    "layer": 10
+  },
+
+  "resume_btn@common.button": {
+    "size": [180, 28],
+    "$pressed_button_name": "button.menu_continue",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [0, -30],
+    "layer": 10,
+    "controls": [
+      { "bg": { "type": "image", "texture": "textures/ui/White", "color": [0.15, 0.6, 0.3, 0.85], "size": ["100%", "100%"] } },
+      { "lbl": { "type": "label", "text": "§l§f▶ Resume", "shadow": true, "layer": 2 } }
+    ]
+  },
+
+  "quit_btn@common.button": {
+    "size": [180, 28],
+    "$pressed_button_name": "button.menu_quit",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [0, 10],
+    "layer": 10,
+    "controls": [
+      { "bg": { "type": "image", "texture": "textures/ui/White", "color": [0.7, 0.12, 0.12, 0.85], "size": ["100%", "100%"] } },
+      { "lbl": { "type": "label", "text": "§l§f✕ Quit", "shadow": true, "layer": 2 } }
+    ]
+  },
+
+  "pause_screen_content": {
+    "type": "panel",
+    "controls": [
+      { "overlay@pause.dark_overlay": {} },
+      { "title@pause.pause_title": {} },
+      { "div@pause.divider": {} },
+      { "resume@pause.resume_btn": {} },
+      { "quit@pause.quit_btn": {} }
+    ]
+  }
+}

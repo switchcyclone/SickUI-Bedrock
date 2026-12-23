@@ -1,0 +1,110 @@
+{
+  "namespace": "hud",
+
+  "sick_heart_renderer": {
+    "type": "panel",
+    "size": [81, 9],
+    "anchor_from": "bottom_left",
+    "anchor_to": "bottom_left",
+    "offset": [4, -42],
+    "layer": 20,
+    "controls": [
+      {
+        "hearts": {
+          "type": "custom",
+          "renderer": "heart_renderer",
+          "size": ["100%", "100%"],
+          "layer": 1
+        }
+      },
+      {
+        "heart_glow": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [0.8, 0.1, 0.2, 0.12],
+          "size": ["100% + 6px", "100% + 4px"],
+          "offset": [-3, -2],
+          "layer": 0
+        }
+      }
+    ]
+  },
+
+  "sick_hunger_renderer": {
+    "type": "panel",
+    "size": [81, 9],
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "offset": [-4, -42],
+    "layer": 20,
+    "controls": [
+      {
+        "hunger": {
+          "type": "custom",
+          "renderer": "hunger_renderer",
+          "size": ["100%", "100%"],
+          "layer": 1
+        }
+      },
+      {
+        "hunger_glow": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [0.7, 0.5, 0.1, 0.12],
+          "size": ["100% + 6px", "100% + 4px"],
+          "offset": [3, -2],
+          "layer": 0
+        }
+      }
+    ]
+  },
+
+  "sick_xp_bar": {
+    "type": "panel",
+    "size": [182, 5],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [0, -29],
+    "layer": 20,
+    "controls": [
+      {
+        "xp": {
+          "type": "custom",
+          "renderer": "experience_bar_renderer",
+          "size": ["100%", "100%"],
+          "layer": 1
+        }
+      },
+      {
+        "xp_glow": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [0.2, 0.9, 0.3, 0.08],
+          "size": ["100% + 4px", "100% + 2px"],
+          "layer": 0
+        }
+      }
+    ]
+  },
+
+  "sick_hotbar_bg": {
+    "type": "image",
+    "texture": "textures/ui/White",
+    "color": [0.08, 0.08, 0.14, 0.72],
+    "size": [184, 24],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [0, -1],
+    "layer": 5
+  },
+
+  "root_panel": {
+    "type": "panel",
+    "controls": [
+      { "hotbar_bg@hud.sick_hotbar_bg": {} },
+      { "hearts@hud.sick_heart_renderer": {} },
+      { "hunger@hud.sick_hunger_renderer": {} },
+      { "xp@hud.sick_xp_bar": {} }
+    ]
+  }
+}

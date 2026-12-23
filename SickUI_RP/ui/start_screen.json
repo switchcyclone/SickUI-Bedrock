@@ -1,0 +1,119 @@
+{
+  "namespace": "start",
+
+  "sick_bg": {
+    "type": "image",
+    "texture": "textures/ui/White",
+    "color": [0.06, 0.06, 0.12, 0.92],
+    "layer": 0,
+    "size": ["100%", "100%"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left"
+  },
+
+  "sick_title": {
+    "type": "label",
+    "text": "§l§d✦ §fSICK§dUI §f✦",
+    "font_size": "extra_large",
+    "color": [1, 1, 1, 1],
+    "shadow": true,
+    "layer": 10,
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [0, 30],
+    "size": [200, 30]
+  },
+
+  "sick_subtitle": {
+    "type": "label",
+    "text": "§7Bedrock Edition  •  Custom UI",
+    "font_size": "small",
+    "color": [0.6, 0.6, 0.7, 1],
+    "shadow": true,
+    "layer": 10,
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [0, 55],
+    "size": [250, 20]
+  },
+
+  "play_button@common.button": {
+    "size": [200, 32],
+    "$button_text": "§l§f▶  PLAY",
+    "$pressed_button_name": "button.menu_play",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [0, -20],
+    "layer": 10,
+    "controls": [
+      {
+        "bg": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [0.4, 0.15, 0.7, 0.85],
+          "size": ["100%", "100%"]
+        }
+      },
+      {
+        "label": {
+          "type": "label",
+          "text": "§l§f▶  PLAY",
+          "shadow": true,
+          "layer": 2
+        }
+      }
+    ]
+  },
+
+  "settings_button@common.button": {
+    "size": [200, 32],
+    "$button_text": "§l§f⚙  SETTINGS",
+    "$pressed_button_name": "button.menu_settings",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [0, 20],
+    "layer": 10,
+    "controls": [
+      {
+        "bg": {
+          "type": "image",
+          "texture": "textures/ui/White",
+          "color": [0.2, 0.2, 0.3, 0.8],
+          "size": ["100%", "100%"]
+        }
+      },
+      {
+        "label": {
+          "type": "label",
+          "text": "§l§f⚙  SETTINGS",
+          "shadow": true,
+          "layer": 2
+        }
+      }
+    ]
+  },
+
+  "credit": {
+    "type": "label",
+    "text": "§8SickUI v1.0  §5♦",
+    "font_size": "small",
+    "shadow": true,
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [0, -10],
+    "size": [200, 10],
+    "layer": 10
+  },
+
+  "start_screen_content": {
+    "type": "panel",
+    "controls": [
+      { "bg@start.sick_bg": {} },
+      { "title@start.sick_title": {} },
+      { "sub@start.sick_subtitle": {} },
+      { "play@start.play_button": {} },
+      { "settings@start.settings_button": {} },
+      { "cred@start.credit": {} }
+    ]
+  }
+}
